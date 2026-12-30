@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Local state & secrets
+.env
+data/
+*.db
+*.db-shm
+*.db-wal
+
+# OS
+.DS_Store
